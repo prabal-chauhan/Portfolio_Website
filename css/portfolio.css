@@ -1,0 +1,123 @@
+/* Additional content styles for the portfolio refresh. */
+.hero-companies {
+  font-size: 1.15rem;
+  margin: 0.5rem 0;
+}
+
+.hero-tagline {
+  font-size: 1.35rem;
+  max-width: 760px;
+  margin: 1rem 0;
+}
+
+.hero-highlight {
+  color: #eece1a;
+  font-weight: 600;
+  max-width: 900px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+}
+
+.hero-actions .btn-light,
+.hero-actions .btn-dark {
+  display: inline-block;
+  margin: 0;
+}
+
+.content-section {
+  margin-top: 2rem;
+}
+
+.section-heading {
+  margin: 0 0 1rem;
+  border-bottom: 2px solid #eece1a;
+  padding-bottom: 0.35rem;
+}
+
+.experience-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.experience-grid .job {
+  background: #515151;
+  padding: 1rem;
+  border-bottom: #eece1a 4px solid;
+}
+
+.experience-grid .job h3 {
+  font-size: 1.25rem;
+}
+
+.experience-grid .job h4,
+.job-dates {
+  margin: 0.35rem 0;
+}
+
+.experience-grid .job ul {
+  padding-left: 1.25rem;
+}
+
+.earlier-experience,
+.info-panel,
+.certificate-links {
+  background: #515151;
+  padding: 1rem;
+  border-left: #eece1a 4px solid;
+}
+
+.info-panel p:first-child,
+.certificate-links p:first-child {
+  margin-top: 0;
+}
+
+.info-panel p:last-child,
+.certificate-links p:last-child {
+  margin-bottom: 0;
+}
+
+.case-studies .case-study {
+  background: #515151;
+  border-bottom: #eece1a 4px solid;
+  padding: 1rem;
+}
+
+.case-study h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.75rem;
+}
+
+.case-study p {
+  margin: 0.5rem 0;
+}
+
+.certificate-links a {
+  color: #eece1a;
+  text-decoration: underline;
+}
+
+@media screen and (max-width: 768px) {
+  .experience-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-actions {
+    justify-content: center;
+  }
+}
+
+@media screen and (max-width: 500px) {
+  .hero-tagline {
+    font-size: 1.1rem;
+  }
+
+  .hero-highlight {
+    font-size: 0.95rem;
+  }
+}
