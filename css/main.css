@@ -118,7 +118,8 @@ main#home {
   color: #fff;
 }
 main#home h1 { margin: 0; margin-top: 0; font-size: clamp(3.2rem, 8vw, 6.8rem); line-height: 1.02; }
-main#home h1.lg-heading { font-size: clamp(3.2rem, 8vw, 6.8rem); }
+main#home h1.lg-heading { color: #ffffff; font-size: clamp(3.2rem, 8vw, 6.8rem); }
+main#home h1.lg-heading .text-secondary { color: #70f2e7; }
 main#home h2.sm-heading {
   width: fit-content;
   max-width: 100%;
